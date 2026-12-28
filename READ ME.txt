@@ -1,0 +1,13 @@
+SARAL homepage - first version
+Saved 28 December 2026
+
+To view: double-click index.html. It opens in your browser and works offline
+(only the Book a demo, customer story and footer links need internet).
+
+Keep all the files together in this folder. If you share it, send the whole folder.
+
+index.html            the page (hero and brand wall are inside it)
+film.css, film.js     the scrolling story, brand cards and pricing
+kit.css               drawings in the AI team section
+tail.css, tail.js     founder letter, closing question and footer
+media, fonts          photos, logos and the handwriting font
